@@ -45,3 +45,27 @@ margin-bottom: 24px;
     font-size: 26px;
   }
 }
+button {
+    background: #6b3e26;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+body.dark {
+    background: #1e1714;
+    color: #f2e9e1;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark a {
+    color: #f0b27a;
+}
+
+body.dark .card {
+    background: #33271f;
+}
