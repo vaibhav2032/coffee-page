@@ -69,3 +69,69 @@ body.dark a {
 body.dark .card {
     background: #33271f;
 }
+ {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+#menu-links {
+    display: flex;
+    gap: 16px;
+}
+
+#menu-button {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    #menu-button {
+        display: block;
+    }
+
+    #menu-links {
+        display: none;
+        flex-direction: column;
+        order: 3;
+        width: 100%;
+    }
+
+    #menu-links.open {
+        display: flex;
+    }
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+#menu-links {
+    display: flex;
+    gap: 16px;
+}
+
+#menu-button {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    #menu-button {
+        display: block;
+    }
+
+    #menu-links {
+        display: none;
+        flex-direction: column;
+        order: 3;
+        width: 100%;
+    }
+
+    #menu-links.open {
+        display: flex;
+    }
+}

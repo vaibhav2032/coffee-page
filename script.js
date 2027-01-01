@@ -10,3 +10,9 @@ themeButton.addEventListener("click", function () {
         themeButton.textContent = "Dark mode";
     }
 });
+const menuButton = document.querySelector("#menu-button");
+const menuLinks = document.querySelector("#menu-links");
+
+menuButton.addEventListener("click", function () {
+    menuLinks.classList.toggle("open");
+});
