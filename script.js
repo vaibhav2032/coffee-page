@@ -16,3 +16,6 @@ const menuLinks = document.querySelector("#menu-links");
 menuButton.addEventListener("click", function () {
     menuLinks.classList.toggle("open");
 });
+menuLinks.addEventListener("click", function () {
+    menuLinks.classList.remove("open");
+});
